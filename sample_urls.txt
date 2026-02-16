@@ -1,0 +1,12 @@
+# Sample URLs for batch clickjacking scan
+# One URL per line; # comments ignored
+
+# Vulnerable (no protection)
+https://httpbin.org/get
+https://example.com
+
+# Protected (X-Frame-Options)
+https://httpbin.org/response-headers?X-Frame-Options=DENY
+
+# Protected (CSP frame-ancestors)
+https://httpbin.org/response-headers?Content-Security-Policy=frame-ancestors%20%27none%27
